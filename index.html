@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <meta charset="UTF-8">
+   <title>Simple Wordle</title>
+   <meta name="author" content="S4JA Girls">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   <header>
+      <h1>WORDLE GAME</h1>
+      <p id="date"></p>
+   </header>
+
+   <main>
+      <form>
+
+         <section id="game">
+            <div id="game"></div>
+         </section>
+
+         <section>
+            <button type="button" class="button" onclick="checkGuess()">Guess</button>
+
+            <button type="button" class="button" onclick="resetGame()">Reset</button>
+         </section>
+
+         <section>
+            <audio id="winSound" src="Golden.mp3"></audio>
+            <audio id="lostSound" src="Takedown.mp3"></audio>
+         </section>
+
+      </form>
+
+      <section>
+         <p id="message"></p>
+      </section>
+
+   </main>
+
+   <script src="script.js"></script>
+
+</body>
+</html>
